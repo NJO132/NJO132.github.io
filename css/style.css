@@ -1,4 +1,4 @@
-/* ---------- Tokens ---------- */
+/* Tokens */
 :root {
   --bg: #f4f5f6;
   --surface: #ffffff;
@@ -19,7 +19,7 @@
   --topbar-h: 64px;
 }
 
-/* ---------- Base ---------- */
+/* Base */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--topbar-h) + 16px); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
@@ -62,7 +62,7 @@ a .ico { margin-left: 0.3em; }
 }
 .skip:focus { top: 1rem; }
 
-/* ---------- Motion primitives ---------- */
+/* Motion primitives */
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
 @keyframes fade { from { opacity: 0; } }
 @keyframes draw { from { transform: scaleX(0); } }
@@ -83,7 +83,7 @@ a .ico { margin-left: 0.3em; }
   animation-delay: calc(var(--base, 0ms) + var(--d, 0) * 55ms);
 }
 
-/* ---------- Buttons ---------- */
+/* Buttons */
 .btn {
   display: inline-flex; align-items: center; gap: 0.5em;
   min-height: 48px; padding: 0.75rem 1.35rem;
@@ -101,7 +101,7 @@ a .ico { margin-left: 0.3em; }
 .btn--ghost:hover { background: var(--surface); color: var(--accent); border-color: var(--accent); }
 .btn--small { min-height: 40px; padding: 0.45rem 1rem; font-size: 0.9375rem; }
 
-/* ---------- Top bar ---------- */
+/* Top bar */
 .topbar {
   position: sticky; top: 0; z-index: 50;
   background: rgba(244, 245, 246, 0.86);
@@ -158,7 +158,7 @@ a .ico { margin-left: 0.3em; }
   .intro__actions .btn { width: 100%; justify-content: center; }
 }
 
-/* ---------- Hero ---------- */
+/* Hero */
 .hero { position: relative; isolation: isolate; overflow: hidden; }
 .hero__canvas {
   position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%;
@@ -208,7 +208,7 @@ a .ico { margin-left: 0.3em; }
 .motion .intro__facts { animation: rise 0.9s var(--ease-out) 0.68s backwards; }
 .motion .intro__actions { animation: rise 0.9s var(--ease-out) 0.8s backwards; }
 
-/* ---------- Section headings ---------- */
+/* Section headings */
 .section-head {
   position: relative;
   display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 0.75rem 2rem;
@@ -230,7 +230,7 @@ a .ico { margin-left: 0.3em; }
 }
 .section-head--light::after { background: rgba(255, 255, 255, 0.35); }
 
-/* ---------- Projects ---------- */
+/* Projects */
 .work { padding-top: clamp(1rem, 3vw, 2rem); padding-bottom: 2rem; }
 .project { padding-block: clamp(1.75rem, 3.5vw, 2.75rem) clamp(2.5rem, 5vw, 4rem); }
 
@@ -403,7 +403,7 @@ a .ico { margin-left: 0.3em; }
 
 .only-phone { display: none; }
 
-/* ---------- Projects on phones: a vertical list, screenshots in a swipeable strip ---------- */
+/* Projects on phones: a vertical list, screenshots in a swipeable strip */
 @media (max-width: 720px) {
   .only-phone { display: inline; }
   .only-desktop { display: none; }
@@ -442,7 +442,7 @@ a .ico { margin-left: 0.3em; }
   .motion .project:not(.is-entering) .shot { opacity: 0; }
 }
 
-/* ---------- Experience / skills ---------- */
+/* Experience / skills */
 .block { padding-block: clamp(3.5rem, 7vw, 5.5rem); }
 
 .entry { display: grid; gap: 0.75rem 2rem; padding-block: 1.75rem; grid-template-columns: minmax(0, 1fr); }
@@ -500,7 +500,7 @@ a .ico { margin-left: 0.3em; }
   .stack li:hover img { transform: scale(1.2) rotate(-8deg); }
 }
 
-/* ---------- Contact ---------- */
+/* Contact */
 .contact {
   position: relative; isolation: isolate; overflow: hidden;
   background: var(--ink); color: #f1f2f4; padding-block: clamp(4rem, 8vw, 6.5rem);
@@ -544,13 +544,13 @@ a .ico { margin-left: 0.3em; }
 @media (hover: hover) { .contact__list a:hover { padding-left: 0.4rem; } }
 @media (max-width: 720px) { .contact__list li { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; } }
 
-/* ---------- Footer ---------- */
+/* Footer */
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; padding-block: 1.75rem; color: var(--muted); font-size: 0.9rem; }
 .footer a { text-decoration: none; }
 .footer a .ico { transition: transform 0.3s var(--ease-spring); }
 .footer a:hover .ico { transform: translateY(-3px); }
 
-/* ---------- Screenshot viewer ---------- */
+/* Screenshot viewer */
 .viewer {
   width: 100vw; height: 100vh; max-width: none; max-height: none;
   height: 100dvh;
@@ -585,7 +585,7 @@ a .ico { margin-left: 0.3em; }
   .viewer__nav--next { justify-self: end; grid-column: 1; }
 }
 
-/* ---------- Reduced motion ---------- */
+/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }

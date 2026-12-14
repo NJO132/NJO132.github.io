@@ -5,7 +5,7 @@
   const motion = root.classList.contains("motion"); // set in <head> when the reader hasn't asked for reduced motion
   const fineHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-  /* ---------- Top bar: border + reading progress ---------- */
+  // Top bar: border + reading progress
   const topbar = document.querySelector(".topbar");
   const tabBar = document.querySelector(".slider__bar");
   let scrollQueued = false;
@@ -22,7 +22,7 @@
     if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(onScroll); }
   }, { passive: true });
 
-  /* ---------- Mobile menu ---------- */
+  // Mobile menu
   const menuBtn = document.querySelector(".topbar__menu");
   const siteNav = document.getElementById("site-nav");
   if (menuBtn && siteNav) {
@@ -42,7 +42,7 @@
     window.matchMedia("(min-width: 721px)").addEventListener("change", () => setMenu(false));
   }
 
-  /* ---------- Nav: mark the section in view ---------- */
+  // Nav: mark the section in view
   const navLinks = [...document.querySelectorAll(".topbar__nav a")];
   const sections = navLinks
     .map((a) => document.querySelector(a.getAttribute("href")))
@@ -65,7 +65,7 @@
     sections.forEach((s) => io.observe(s));
   }
 
-  /* ---------- Hero name: one span per letter, for the entrance and hover ---------- */
+  // Hero name: one span per letter, for the entrance and hover
   const title = document.querySelector(".intro__title");
   if (title) {
     const text = title.textContent.trim();
@@ -92,7 +92,7 @@
     title.classList.add("is-split");
   }
 
-  /* ---------- Hero: a dot field that follows the cursor and ripples on click ---------- */
+  // Hero: a dot field that follows the cursor and ripples on click
   const hero = document.querySelector(".hero");
   const canvas = hero?.querySelector(".hero__canvas");
   const ctx = canvas?.getContext?.("2d");
@@ -206,7 +206,7 @@
     start();
   }
 
-  /* ---------- Count-up numbers ---------- */
+  // Count-up numbers
   const countUp = (el) => {
     const target = Number(el.dataset.count);
     const suffix = el.dataset.suffix || "";
@@ -220,7 +220,7 @@
     requestAnimationFrame(tick);
   };
 
-  /* ---------- Scroll reveals ---------- */
+  // Scroll reveals
   document.querySelectorAll("[data-stagger]").forEach((g) => {
     [...g.children].forEach((c, i) => c.style.setProperty("--d", i));
   });
@@ -244,7 +244,7 @@
     revealEls.forEach((el) => el.classList.add("is-in"));
   }
 
-  /* ---------- Magnetic buttons ---------- */
+  // Magnetic buttons
   if (motion && fineHover) {
     document.querySelectorAll(".btn, .copy").forEach((el) => {
       el.addEventListener("pointermove", (e) => {
@@ -257,7 +257,7 @@
     });
   }
 
-  /* ---------- Screenshots tilt toward the cursor ---------- */
+  // Screenshots tilt toward the cursor
   if (motion && fineHover) {
     document.querySelectorAll(".shot__btn").forEach((btn) => {
       btn.addEventListener("pointermove", (e) => {
@@ -275,7 +275,7 @@
     });
   }
 
-  /* ---------- Project slider (desktop) / stacked list (phones) ---------- */
+  // Project slider (desktop) / stacked list (phones)
   const track = document.querySelector(".slider__track");
   if (track) {
     const slides = [...track.children];
@@ -499,7 +499,7 @@
     }
   }
 
-  /* ---------- Contact: spotlight, local time, copy email ---------- */
+  // Contact: spotlight, local time, copy email
   const contact = document.querySelector(".contact");
   if (contact && fineHover && motion) {
     contact.addEventListener("pointermove", (e) => {
@@ -518,7 +518,8 @@
       tickClock();
       clockWrap.hidden = false;
       setInterval(tickClock, 15000);
-    } catch (_) { /* time zone not supported: leave it hidden */ }
+    } catch (_) { // Time zone not supported: leave it hidden
+    }
   }
 
   const copyBtn = document.querySelector(".copy");
@@ -539,7 +540,7 @@
     });
   }
 
-  /* ---------- Screenshot viewer ---------- */
+  // Screenshot viewer
   const viewer = document.querySelector(".viewer");
   if (!viewer || typeof viewer.showModal !== "function") return; // old browsers: images stay inline
 
