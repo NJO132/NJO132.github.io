@@ -58,9 +58,9 @@
           <ul class="slider__tabs" aria-label="Choose a project">
             <li class="slider__pill" aria-hidden="true"></li>
             <li><button type="button" class="slider__tab" data-slide="0" aria-controls="scanfit">Scanfit</button></li>
-            <li><button type="button" class="slider__tab" data-slide="1" aria-controls="nakhlah">Nakhlah</button></li>
-            <li><button type="button" class="slider__tab" data-slide="2" aria-controls="closer">Closer</button></li>
-            <li><button type="button" class="slider__tab" data-slide="3" aria-controls="the-platform">The Platform</button></li>
+            <li><button type="button" class="slider__tab" data-slide="1" aria-controls="the-platform">The Platform</button></li>
+            <li><button type="button" class="slider__tab" data-slide="2" aria-controls="nakhlah">Nakhlah</button></li>
+            <li><button type="button" class="slider__tab" data-slide="3" aria-controls="closer">Closer</button></li>
             <li><button type="button" class="slider__tab" data-slide="4" aria-controls="ppe">PPE detection</button></li>
             <li><button type="button" class="slider__tab" data-slide="5" aria-controls="job-matcher">Job Matcher</button></li>
           </ul>
@@ -106,11 +106,42 @@
         </div>
       </article>
 
-      <!-- 02 Nakhlah -->
-      <article class="project" id="nakhlah" role="group" aria-roledescription="slide" aria-label="2 of 6: Nakhlah" style="--panel:#dfe4d4;--panel-ink:#22301a">
+      <!-- 02 The Platform -->
+      <article class="project" id="the-platform" role="group" aria-roledescription="slide" aria-label="2 of 6: The Platform" style="--panel:#16113a;--panel-ink:#eeeaff">
+        <div class="wrap project__grid project__grid--wide">
+          <div class="project__text">
+            <p class="project__kicker">02 · Full-stack web</p>
+            <h3 class="project__title">The Platform</h3>
+            <p class="project__sum">Everything a KFUPM student wants to know about a course, on one site.</p>
+            <p>Course pages, resources, announcements and instructor evaluations. I built the React interfaces and the REST APIs behind them.</p>
+            <ul class="stack" aria-label="Tech stack"><li><img src="assets/icons/mongodb.svg" alt="" width="18" height="18">MongoDB</li><li><img src="assets/icons/express.svg" alt="" width="18" height="18">Express</li><li><img src="assets/icons/react.svg" alt="" width="18" height="18">React</li><li><img src="assets/icons/nodejs.svg" alt="" width="18" height="18">Node.js</li></ul>
+            <p class="project__links"><a href="https://github.com/NJO132/The-Platform">Source on GitHub<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+          </div>
+          <div class="shots shots--wide" data-gallery="The Platform">
+            <figure class="shot">
+              <button type="button" class="shot__btn" aria-label="Enlarge: The Platform home page">
+                <picture><source srcset="assets/img/platform-home.webp" type="image/webp"><img src="assets/img/platform-home.jpg" width="1600" height="763" alt="The Platform home page: 'The only platform you need', a one-stop platform for KFUPM course information and resources." loading="lazy" decoding="async"></picture>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button type="button" class="shot__btn" aria-label="Enlarge: The Platform course page">
+                <picture><source srcset="assets/img/platform-course.webp" type="image/webp"><img src="assets/img/platform-course.jpg" width="1600" height="792" alt="The Platform course page for ICS-202, Data Structures and Algorithms, with links to experiences, instructors, groups and resources." loading="lazy" decoding="async"></picture>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button type="button" class="shot__btn" aria-label="Enlarge: The Platform instructor evaluations">
+                <picture><source srcset="assets/img/platform-instructor.webp" type="image/webp"><img src="assets/img/platform-instructor.jpg" width="1600" height="791" alt="The Platform instructor page with average ratings for personality, teaching and grading, and written student evaluations." loading="lazy" decoding="async"></picture>
+              </button>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 Nakhlah -->
+      <article class="project" id="nakhlah" role="group" aria-roledescription="slide" aria-label="3 of 6: Nakhlah" style="--panel:#dfe4d4;--panel-ink:#22301a">
         <div class="wrap project__grid">
           <div class="project__text">
-            <p class="project__kicker">02 · IoT + Cloud · Senior design project</p>
+            <p class="project__kicker">03 · IoT + Cloud · Senior design project</p>
             <h3 class="project__title">Nakhlah</h3>
             <p class="project__sum">Catches Red Palm Weevil inside a date palm before the tree shows any sign of it.</p>
             <p>Vibration sensors on each tree feed a cloud ML model that alerts the farmer when a palm looks infested. I built the Flutter app and the real-time AWS backend.</p>
@@ -136,11 +167,11 @@
         </div>
       </article>
 
-      <!-- 03 Closer -->
-      <article class="project" id="closer" role="group" aria-roledescription="slide" aria-label="3 of 6: Closer" style="--panel:#252a36;--panel-ink:#eef0f4">
+      <!-- 04 Closer -->
+      <article class="project" id="closer" role="group" aria-roledescription="slide" aria-label="4 of 6: Closer" style="--panel:#252a36;--panel-ink:#eef0f4">
         <div class="wrap project__grid">
           <div class="project__text">
-            <p class="project__kicker">03 · Mobile + Real-time</p>
+            <p class="project__kicker">04 · Mobile + Real-time</p>
             <h3 class="project__title">Closer</h3>
             <p class="project__sum">A real-time chat app with one shared question a day, and no peeking.</p>
             <p>Both people get the same question each day, and each answer stays hidden until the other person replies. Messages and images sync live over Socket.IO.</p>
@@ -161,32 +192,6 @@
             <figure class="shot">
               <button type="button" class="shot__btn" aria-label="Enlarge: Closer avatar picker">
                 <picture><source srcset="assets/img/closer-avatar.webp" type="image/webp"><img src="assets/img/closer-avatar.jpg" width="720" height="1525" alt="Closer profile screen with a sheet to upload a photo or choose a preset avatar." loading="lazy" decoding="async"></picture>
-              </button>
-            </figure>
-          </div>
-        </div>
-      </article>
-
-      <!-- 04 The Platform -->
-      <article class="project" id="the-platform" role="group" aria-roledescription="slide" aria-label="4 of 6: The Platform" style="--panel:#16113a;--panel-ink:#eeeaff">
-        <div class="wrap project__grid project__grid--wide">
-          <div class="project__text">
-            <p class="project__kicker">04 · Full-stack web</p>
-            <h3 class="project__title">The Platform</h3>
-            <p class="project__sum">Everything a KFUPM student wants to know about a course, on one site.</p>
-            <p>Course pages, resources, announcements and instructor evaluations. I built the React interfaces and the REST APIs behind them.</p>
-            <ul class="stack" aria-label="Tech stack"><li><img src="assets/icons/mongodb.svg" alt="" width="18" height="18">MongoDB</li><li><img src="assets/icons/express.svg" alt="" width="18" height="18">Express</li><li><img src="assets/icons/react.svg" alt="" width="18" height="18">React</li><li><img src="assets/icons/nodejs.svg" alt="" width="18" height="18">Node.js</li></ul>
-            <p class="project__links"><a href="https://github.com/NJO132/The-Platform">Source on GitHub<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-          </div>
-          <div class="shots shots--wide" data-gallery="The Platform">
-            <figure class="shot">
-              <button type="button" class="shot__btn" aria-label="Enlarge: The Platform home page">
-                <picture><source srcset="assets/img/platform-home.webp" type="image/webp"><img src="assets/img/platform-home.jpg" width="1600" height="763" alt="The Platform home page: 'The only platform you need', a one-stop platform for KFUPM course information and resources." loading="lazy" decoding="async"></picture>
-              </button>
-            </figure>
-            <figure class="shot">
-              <button type="button" class="shot__btn" aria-label="Enlarge: The Platform course page">
-                <picture><source srcset="assets/img/platform-course.webp" type="image/webp"><img src="assets/img/platform-course.jpg" width="1600" height="772" alt="The Platform course page for ICS-104 with links to experiences, instructors, groups and resources." loading="lazy" decoding="async"></picture>
               </button>
             </figure>
           </div>
